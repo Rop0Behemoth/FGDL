@@ -5,6 +5,9 @@ Just a little list for me and my friends to put our completions on. Spent way mo
 
 -UPDATES
 
+dec 4th, 
+just new levels lol
+
 nov 24th
 
 Fixed typos, added new victor of problematic, new top one, and a medium demon and an easy demon, a bit of everything was
